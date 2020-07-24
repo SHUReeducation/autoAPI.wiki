@@ -1,5 +1,3 @@
-# Basic Architecture
-
 The basic idea behind this project is:
 
 - Build a bridge between all kinds of datasources and APIs
