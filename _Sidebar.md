@@ -1,0 +1,4 @@
+- [English](https://github.com/SHUReeducation/autoAPI/wiki)
+  - [Support](https://github.com/SHUReeducation/autoAPI/wiki/Support)
+- [中文](https://github.com/SHUReeducation/autoAPI/wiki/%E4%B8%BB%E9%A1%B5)
+  - [支持](https://github.com/SHUReeducation/autoAPI/wiki/%E6%94%AF%E6%8C%81)
