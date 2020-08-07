@@ -4,3 +4,4 @@
 - [中文](https://github.com/SHUReeducation/autoAPI/wiki/%E4%B8%BB%E9%A1%B5)
   - [支持](https://github.com/SHUReeducation/autoAPI/wiki/%E6%94%AF%E6%8C%81)
   - [基本架构](https://github.com/SHUReeducation/autoAPI/wiki/%E5%9F%BA%E6%9C%AC%E6%9E%B6%E6%9E%84)
+  - [配置](https://github.com/SHUReeducation/autoAPI/wiki/%E9%85%8D%E7%BD%AE)
