@@ -37,9 +37,11 @@ The supported configuration items are:
 The system supports the following ways to accept configuration:
 
 - Command line parameters
+- environment
 - yaml/toml/json file
 - .sql file
 - Database meta information
+- default value
 
 The priority decreases from top to bottom, for example:
 - If you provide `-databaseurl=xxx` in the command line, the corresponding `database.url` in yaml will be ignored
