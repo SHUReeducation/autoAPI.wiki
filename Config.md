@@ -37,7 +37,7 @@ The supported configuration items are:
 The system supports the following ways to accept configuration:
 
 - Command line parameters
-- environment
+- environment variable
 - yaml/toml/json file
 - .sql file
 - Database meta information
