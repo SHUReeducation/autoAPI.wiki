@@ -32,4 +32,13 @@ You can add more fields into the config file and get different APIs. View our co
 
 ## Use as a Github Actions Step
 
-TBA
+Basically, since autoAPI is also released as a Docker image, you can use it directly as a step in GitHub Actions:
+
+```yaml
+- name: Build code
+        uses: docker://shureeducation/auto-api:v1.0
+        with:
+          args: -f ./student.yaml -o ./student
+```
+
+You can see this [example](https://github.com/SHUReeducation/autoAPI-GHAction-example).
