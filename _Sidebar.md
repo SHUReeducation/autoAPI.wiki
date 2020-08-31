@@ -1,4 +1,5 @@
 - [English](https://github.com/SHUReeducation/autoAPI/wiki)
+  - [How to use](https://github.com/SHUReeducation/autoAPI/wiki/How-to-use)
   - [Support](https://github.com/SHUReeducation/autoAPI/wiki/Support)
   - [Basic Architecture](https://github.com/SHUReeducation/autoAPI/wiki/Basic-Architecture)
   - [Config](https://github.com/SHUReeducation/autoAPI/wiki/Config)
