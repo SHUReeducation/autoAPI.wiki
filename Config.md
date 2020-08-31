@@ -1,5 +1,3 @@
-⚠️: Some of the functions mentioned in this article are under development
-
 Configuration is used to tell the program how to generate the Web API.
 
 ## Configuration items
