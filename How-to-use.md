@@ -28,7 +28,7 @@ And there's the Golang HTTP API code is waiting for you under `./student`, it's 
 
 Note the generated API assume that there's a environment variable `DB_ADDRESS` to specify the database address to connect to.
 
-You can add more fields into the config file and get different APIs. View our config document for more infomation.
+You can add more fields into the config file and get different APIs. View our [config document](https://github.com/SHUReeducation/autoAPI/wiki/Config) for more infomation.
 
 ## Use as a Github Actions Step
 
