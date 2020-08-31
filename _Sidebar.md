@@ -4,6 +4,7 @@
   - [Basic Architecture](https://github.com/SHUReeducation/autoAPI/wiki/Basic-Architecture)
   - [Config](https://github.com/SHUReeducation/autoAPI/wiki/Config)
 - [中文](https://github.com/SHUReeducation/autoAPI/wiki/%E4%B8%BB%E9%A1%B5)
+  - [如何使用](https://github.com/SHUReeducation/autoAPI/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8)
   - [支持](https://github.com/SHUReeducation/autoAPI/wiki/%E6%94%AF%E6%8C%81)
   - [基本架构](https://github.com/SHUReeducation/autoAPI/wiki/%E5%9F%BA%E6%9C%AC%E6%9E%B6%E6%9E%84)
   - [配置](https://github.com/SHUReeducation/autoAPI/wiki/%E9%85%8D%E7%BD%AE)
