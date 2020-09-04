@@ -3,13 +3,13 @@
 ### Fully support
 
 - PostgreSQL
+- MySQL
 
 ### WIP
 
 ### Planning
 
 - SQLite
-- MySQL
 
 ### NEVER!!!
 
@@ -22,10 +22,10 @@
 - Go
 
 ### WIP
+- Rust
 
 ### Planning
 
-- Rust
 - Python
 - Typescript (Node.js)
 
